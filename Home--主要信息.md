@@ -20,7 +20,9 @@ Welcome to XXXX wiki!
 
 ### reference link 
 [Condo-apartment](http://frontenacproperty.com/properties/condo-apartment/?sort=default&order=DESC)
+
 [gottarent](http://www.gottarent.com/kingston-on-rentals)
+
 [panadew](https://www.panadew.ca/)
 
 
