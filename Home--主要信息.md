@@ -1,3 +1,5 @@
+
+[English edition]
 Welcome to XXXX wiki!
 
 ## Function: 
